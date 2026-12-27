@@ -1,0 +1,51 @@
+﻿id,set,type,question,answer,doc1,quote1,doc2,quote2
+1,dev,simple,"An ATM debited my account but gave no cash. How long can the bank take to reverse it, and what do I get if it is late?",Within T+5 days; ₹100 per day of delay after that.,13807,Customer’s account debited but cash not dispensed.,,
+2,dev,simple,Up to what amount can a subscription auto-pay go through without an OTP?,"₹15,000 per transaction.",13374,"authorised without AFA up to ₹15,000/- per transaction",,
+3,dev,simple,What is the no-OTP auto-pay limit for mutual fund SIPs and insurance premiums?,"₹1,00,000 per transaction.",13374,"without AFA up to ₹1,00,000/- per transaction",,
+4,dev,simple,How early must I be told before an auto-debit happens?,At least 24 hours before the debit.,13374,at least 24 hours prior to the actual charge / debit,,
+5,dev,simple,What is the maximum tap-and-pay card amount without a PIN?,"₹5,000 per transaction.",13760,"for transactions up to ₹5,000/- per transaction",,
+6,dev,simple,What are the per-payment and total limits for UPI Lite?,"₹1,000 per transaction, ₹5,000 total.",13808,"the enhanced limits shall be ₹1,000 per transaction with ₹5,000 being the total limit",,
+7,dev,simple,What happens if a bank delays closing my credit card after I ask?,"It must close within seven working days, or pay ₹500 per calendar day of delay (if no dues).",13155,result in a penalty of ₹500 per calendar day of delay,,
+8,dev,simple,What happens to a credit card I have not used for over a year?,"The issuer starts closure after telling you; no reply in 30 days means it is closed, subject to dues.",13155,has not been used for a period of more than one year,,
+9,dev,simple,How much notice must a card issuer give before changing the terms?,30 days.,13155,30 days’ notice of the change shall be given to the cardholder,,
+10,dev,simple,What net worth does a bank need to start a credit card business?,₹100 crore and above.,13155,Banks with net worth of ₹100 crore and above,,
+11,dev,simple,By when must a small wallet be upgraded to full KYC?,"Within 24 months of issue, or no further credit is allowed.",12156,within a period of 24 months from the date of issue of the PPI,,
+12,dev,simple,What is the most money a prepaid gift card can hold?,"₹10,000.",12156,"Maximum value of each such prepaid gift instrument shall not exceed Rs.10,000/-",,
+13,dev,simple,What is the largest single cross-border payment an online payment aggregator can process?,₹25 lakh per transaction.,12896,the maximum value per transaction shall be ₹25 lakh,,
+14,dev,simple,"After I change my registered mobile number, how long before online payments are allowed again?",A cooling period of at least 12 hours.,13751,cooling period of minimum 12 hours,,
+15,dev,simple,How many days does someone get to reply to a fraud show cause notice from a bank?,At least 21 days.,13641,not less than 21 days,,
+16,dev,simple,Which agency should a public sector bank report a fraud of ₹10 crore to?,The CBI (₹6 crore and above).,13641,₹6 crore and above | Central Bureau of Investigation (CBI),,
+17,dev,simple,How long can an internal ombudsman stay in the job at a bank?,Fixed term of at least three years; at most five years in total.,13271,shall be a fixed term of not less than three years,,
+18,dev,simple,"How often must a bank refresh KYC for high, medium and low risk customers?","Every 2, 8 and 10 years respectively.",13141,at least once in every two years for high-risk customers,,
+19,dev,simple,What is the highest balance allowed in a small account opened without full documents?,"₹50,000 at any time.",13141,"the balance at any point of time does not exceed ₹50,000",,
+20,dev,simple,How often must a bank do vulnerability assessment and penetration testing on critical systems?,"VA every six months, PT every 12 months.",13643,VA shall be conducted at least once in every six months and PT at least once in 12 months,,
+21,dev,simple,Can a bank outsource its internal audit or loan approval decisions?,"No, core management functions cannot be outsourced.",13139,shall however not outsource core management functions,,
+22,final,simple,In which country must payment companies store their transaction data?,Only in India.,13806,are stored in a system only in India,,
+23,final,simple,Who runs the Bharat Bill payment platform?,NPCI Bharat BillPay Ltd (NBBL).,12616,NBBL is the entity authorised as the Payment System Provider,,
+24,final,simple,For how long is permission to run a new payment system valid?,It is perpetual for a new entity.,13502,will be given on a perpetual basis,,
+25,final,simple,"Whom must a bank inform when it launches a view-only internet banking service, and how soon?","RBI's Department of Regulation, within thirty days of the decision.",13163,The banks commencing view only digital banking channel(s),,
+26,final,simple,By what date did payment firms have to follow the new two-factor authentication rules?,"April 01, 2026.",12898,"shall ensure compliance with these directions by April 01, 2026",,
+27,final,simple,How long may a bank keep an old version of its mobile app working after a new release?,Not more than six months.,13642,not exceeding six months from the date of release of newer version,,
+28,final,simple,How long must banks keep records of customer transactions?,At least five years from the transaction date.,13141,for at least five years from the date of transaction,,
+29,final,simple,How quickly should a wallet company resolve my complaint?,"Preferably 48 hours, and no later than 30 days.",12156,preferably within 48 hours,,
+30,final,simple,What is the cap on merchant fees for debit card payments at small shops?,"0.40% (0.30% for QR), capped at ₹200, for turnover up to ₹20 lakh.",13760,Not exceeding 0.40%,,
+31,dev,two,Compare the no-PIN limit for contactless cards with the limit for an offline digital payment.,"Contactless ₹5,000; offline ₹500 per payment (₹2,000 total).",13760,"for transactions up to ₹5,000/- per transaction",13808,The upper limit of an offline payment transaction shall be ₹500
+32,dev,two,Does a new wallet company or a new payment aggregator need more net worth when applying?,"Payment aggregator: ₹15 crore, against ₹5 crore for a wallet (PPI) issuer.",12156,minimum positive net-worth of Rs.5 crore,12896,minimum net-worth of ₹15 crore at the time of tendering application
+33,dev,two,How fast must banks and non-bank payment operators each report a cyber incident to RBI?,Both within six hours of detection.,13643,shall report cyber incidents within six hours of detection,13751,within 6 hours of detection
+34,dev,two,"How soon must a bank report a fraud case, and how soon a cyber incident?",Fraud (FMR) within 14 days of classification; cyber incident within six hours.,13641,not later than 14 days from the date of classification,13643,shall report cyber incidents within six hours of detection
+35,dev,two,"What happens when I don't use a credit card for a year, compared with a wallet?",Card: closure process starts. Wallet: made inactive after notice.,13155,has not been used for a period of more than one year,12156,PPIs with no financial transaction for a consecutive period of one year
+36,dev,two,"How many authentication factors does a digital payment need, and up to what amount is an auto-pay exempt?","At least two; recurring auto-pay is exempt up to ₹15,000.",12898,at least two distinct factors of authentication,13374,"authorised without AFA up to ₹15,000/- per transaction"
+37,dev,two,"For how long must banks keep transaction records, and wallet companies their transaction logs?",Banks at least five years; wallet issuers at least ten years.,13141,for at least five years from the date of transaction,12156,log of all the transactions undertaken using the PPIs for at least ten years
+38,final,two,What is the deadline to resolve a complaint for a wallet company and for a bank with an internal ombudsman?,30 days for both.,12156,not later than 30 days from the date of receipt of such complaint,13271,within a period of 30 days from the date of receipt of complaint by the bank
+39,final,two,"What daily compensation applies to a failed UPI transfer, and to a late credit card closure?",₹100 per day (beyond T+1); ₹500 per day.,13807,"If unable to credit the beneficiary account, auto reversal (R)",13155,result in a penalty of ₹500 per calendar day of delay
+40,final,two,Compare the age limit of an internal ombudsman with the review frequency of a bank's fraud policy.,Not over 70 years; policy reviewed at least once in three years.,13271,The IO shall not be over 70 years of age,13641,review the Fraud Risk Management Policy at least once in three years
+41,dev,none,What is the current RBI repo rate?,I don't know.,,,,
+42,dev,none,What is the maximum loan-to-value ratio for a gold loan?,I don't know.,,,,
+43,dev,none,How much bank deposit is insured if a bank fails?,I don't know.,,,,
+44,dev,none,What CIBIL score do I need for a home loan?,I don't know.,,,,
+45,dev,none,What tax do I pay on crypto profits?,I don't know.,,,,
+46,dev,none,What is the minimum amount for an RTGS transfer?,I don't know.,,,,
+47,dev,none,What interest does a savings account pay?,I don't know.,,,,
+48,final,none,What are the charges for a bank locker?,I don't know.,,,,
+49,final,none,What is the interest rate on an education loan?,I don't know.,,,,
+50,final,none,How many digital rupee notes are in circulation?,I don't know.,,,,
