@@ -3,52 +3,56 @@
 Ask a question about Indian payment, card, KYC or fraud rules. The app answers only from
 19 RBI Master Directions, shows its sources, and says "I don't know" when they don't cover it.
 
-**Live demo:** _add link_ | **Demo video:** _add link_
+**Live demo:** https://rbi-rag-5hpzp4e2x8dzgwpv8zs6ub.streamlit.app
+
+![The app comparing an unused credit card with an unused wallet](screenshot.png)
 
 ## How it works
 
 ```mermaid
 flowchart LR
-  A[19 RBI documents] --> B[1,140 chunks]
-  B --> C[Vector search: top 30]
-  C --> D[Reranker: top 5]
-  D --> E[LLM answer with citations]
+  Q[Question] --> S[LLM splits it and adds RBI terms]
+  S --> V[Vector search over 1,140 chunks: top 30]
+  V --> R[Reranker: top 5, or top 3 per part]
+  R --> L[LLM answer with citations]
 ```
 
 ## Results
 
-The test set has 50 questions: 30 need one document, 10 need two, 10 have no answer in the
-documents. 15 are held back for one final check. Search scores below use the 28 answerable
-development questions: is the exact right passage in the top 5?
+50 test questions: 30 need one document, 10 need two, 10 have no answer in the documents.
+I made choices using 35 development questions, then ran the 15 held-back questions once.
+The held-back score is the fair one.
 
-| Chunk size | Method | All (28) | One document (21) | Two documents (7) |
-|---|---|---|---|---|
-| 1000 | Vector search only | 71% | 86% | 29% |
-| 1000 | + keyword search | 61% | 76% | 14% |
-| 1000 | + keyword search + reranker | 82% | 95% | 43% |
-| **1000** | **+ reranker** | **86%** | **100%** | **43%** |
-| 500 | + reranker | 79% | 90% | 43% |
-| 2000 | + reranker | 68% | 81% | 29% |
+| | Development (35) | Held back (15) |
+|---|---|---|
+| Right passage found | 96% (27/28) | 75% (9/12) |
+| Answer matches the reference (first check done with AI) | 96% (27/28) | **83% (10/12)** |
+| Citation points to the right passage | 96% (27/28) | 75% (9/12) |
+| Says "I don't know" when there is no answer | 7/7 | 3/3 |
 
-The reranker helped most. Keyword search made results worse, so the app does not use it.
-The settings were chosen on these same questions, so expect a lower score on new ones.
+What each search step did (right passage found, 1,000-character chunks):
 
-| Answer quality, before question splitting (35 development questions, `openai/gpt-oss-120b`) | Score |
-|---|---|
-| Matches the reference answer (first check done with AI) | 86% (24/28) |
-| Citation points to the right passage | 86% (24/28) |
-| Says "I don't know" when there is no answer | 100% (7/7) |
-| Says "I don't know" when there is an answer | 7% (2/28) |
+| Method | Development (28) | Held back (12) |
+|---|---|---|
+| Vector search only | 71% | 83% |
+| + keyword search (BM25) | 61% | not run |
+| + reranker | 86% | 67% |
+| + reranker, question splitting and RBI terms (used in the app) | 96% | 75% |
+
+- Keyword search made development results worse, with or without the reranker, so I dropped it.
+- Chunks of 500 and 2,000 characters scored lower with the reranker (79% and 68%).
+- **The reranker's gain did not hold up on the held-back questions.** Over all 40 answerable
+  questions, vector search found 30, the reranker 32 and the full system 36. I need more test
+  questions to know whether the reranker helps on its own.
 
 ## Where it fails
 
-- **Questions needing two documents: 3 of 7.** One document fills the results. For "credit card
-  unused for a year, compared with a wallet", all five results were about cards.
-  The app now splits the question and searches once per part; new scores are being measured.
-- **Two answers were wrong but sounded sure.** When only half the evidence was found, the model
-  filled the gap. It said wallet companies keep transaction logs for five years, using a rule
-  about audit logs. The wallet rule says ten.
-- **Small test set.** With 28 questions, one question changes the score by about 4 points.
+- **Confidently wrong when evidence is missing.** It says wallet companies keep transaction logs
+  for six months. The rule says ten years, but that passage was not retrieved.
+- **Mixes up dates.** Asked for a compliance deadline, it gave the date the rules were issued.
+- **Adds details from nearby rules.** It gave the right 30-day limit for wallet complaints, then
+  added a 90-day limit that applies only to unauthorised transactions.
+- **Small test set.** On the held-back questions, one answer changes the score by 8 points.
 
 ## Run it
 
