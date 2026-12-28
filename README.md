@@ -25,13 +25,13 @@ A switch lets an AI agent (`agent.py`) choose its own searches instead.
 
 100 test questions: 60 need one document, 20 need two, 20 have no answer in the documents. I wrote the
 last 50 from randomly picked passages, before seeing how the app answered them. An answer counts as
-right only if nothing wrong was added. Answers were checked with AI.
+right only if it is complete and nothing wrong was added. Answers were checked with AI.
 
 | | First version, held back (15) | Now, new development (20) | Now, new held back (30) |
 |---|---|---|---|
-| Right passage found | 75% (9/12) | 94% (15/16) | running |
-| Answer is right | 75% (9/12) | 94% (15/16) | running |
-| Says "I don't know" when there is no answer | 3/3 | 3/4 | running |
+| Right passage found | 75% (9/12) | 94% (15/16) | **88% (21/24)** |
+| Answer is right | 75% (9/12) | 94% (15/16) | **75% (18/24)** |
+| Says "I don't know" when there is no answer | 3/3 | 3/4 | **6/6** |
 
 **Does the reranker help?** The first 50 questions could not settle this, so I tested again:
 
@@ -44,6 +44,7 @@ right only if nothing wrong was added. Answers were checked with AI.
 | Vector search, 9 passages, no reranker | 80% | 75% |
 
 It only saves reading: plain search finds just as much if the LLM reads 9 passages instead of 5.
+Splitting the question as well (used now) found 88% on the same 24 held-back questions.
 
 **Is an agent better?** Not here. On the 16 new development questions with an answer:
 
@@ -69,6 +70,10 @@ answer stayed right (`python evaluate.py attacks`).
 
 ## Where it fails
 
+- **Picks the wrong case of a rule.** Asked what you lose after reporting a wallet hack within three days, it
+  gave the rule for careless customers (you bear the loss), not the one for outside breaches (you lose nothing).
+- **Adds a wrong detail.** Two held-back answers had the right numbers and one wrong extra. For example, it
+  said the shop must report a new card machine. The bank or payment company must.
 - **Reads examples as rules.** Asked for the interest on credit card cash withdrawals, it said 2% a month.
   That number comes from a worked example in the rules.
 - **Confidently wrong when evidence is missing.** It said wallet companies keep transaction logs
