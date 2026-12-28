@@ -20,13 +20,13 @@ flowchart LR
 ## Results
 
 50 test questions: 30 need one document, 10 need two, 10 have no answer in the documents.
-I made choices using 35 development questions, then ran the 15 held-back questions once.
+I made choices using 35 development questions, then answered the 15 held-back questions once.
 The held-back score is the fair one.
 
 | | Development (35) | Held back (15) |
 |---|---|---|
 | Right passage found | 96% (27/28) | 75% (9/12) |
-| Answer matches the reference (first check done with AI) | 96% (27/28) | **83% (10/12)** |
+| Answer is right, with nothing wrong added (checked with AI) | 96% (27/28) | **75% (9/12)** |
 | Citation points to the right passage | 96% (27/28) | 75% (9/12) |
 | Says "I don't know" when there is no answer | 7/7 | 3/3 |
 
@@ -51,7 +51,7 @@ What each search step did (right passage found, 1,000-character chunks):
   for six months. The rule says ten years, but that passage was not retrieved.
 - **Mixes up dates.** Asked for a compliance deadline, it gave the date the rules were issued.
 - **Adds details from nearby rules.** It gave the right 30-day limit for wallet complaints, then
-  added a 90-day limit that applies only to unauthorised transactions.
+  added a 90-day limit that applies only to unauthorised transactions. I count that answer as wrong.
 - **Small test set.** On the held-back questions, one answer changes the score by 8 points.
 
 ## Run it
