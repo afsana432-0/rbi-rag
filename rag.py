@@ -7,7 +7,7 @@ import re
 import chromadb
 from fastembed import TextEmbedding
 from fastembed.rerank.cross_encoder import TextCrossEncoder
-from openai import OpenAI
+from openai import OpenAI, RateLimitError
 from rank_bm25 import BM25Okapi
 
 MODEL = os.environ.get("LLM_MODEL", "openai/gpt-oss-120b")
@@ -95,7 +95,10 @@ def ask(system, user, model):
 
 def split(question):
     """Break a question about two things into one question per line."""
-    lines = ask(SPLIT, question, SMALL_MODEL)
+    try:
+        lines = ask(SPLIT, question, SMALL_MODEL)
+    except RateLimitError:  # the small model's daily limit: searching the question as asked still works
+        return []
     return [line.strip() for line in lines.split("\n") if line.strip()][:3] or [question]
 
 

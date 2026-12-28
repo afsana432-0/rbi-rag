@@ -1,4 +1,4 @@
-# For the web app and scoring. The API and tests use requirements-api.txt
+# For the web app and scoring. The API, MCP server and tests use requirements-api.txt
 beautifulsoup4==4.15.0
 chromadb==1.5.9
 fastembed==0.10.0

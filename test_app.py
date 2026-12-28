@@ -6,7 +6,7 @@ import httpx
 import pytest
 from fastapi.testclient import TestClient
 from mcp import Client
-from openai import APIConnectionError
+from openai import APIConnectionError, RateLimitError
 
 import agent
 import api
@@ -32,6 +32,14 @@ def test_api_returns_the_answer_and_its_sources(monkeypatch):
     reply = client.post("/ask", json={"question": "How long can an ATM refund take?"}).json()
     assert reply["answer"] == "Five days [1]."
     assert reply["sources"][0]["doc"] == "13807"
+
+
+def test_search_works_when_the_small_model_reaches_its_limit(monkeypatch):
+    def limit(*args):
+        request = httpx.Request("POST", "http://ai")
+        raise RateLimitError("limit", response=httpx.Response(429, request=request), body=None)
+    monkeypatch.setattr(rag, "ask", limit)
+    assert len(rag.search_parts("How long can an ATM refund take?")) == 5
 
 
 def test_api_refuses_long_questions_and_reports_the_ai_limit(monkeypatch):
