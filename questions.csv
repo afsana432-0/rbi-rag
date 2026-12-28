@@ -20,15 +20,15 @@
 19,dev,simple,What is the highest balance allowed in a small account opened without full documents?,"₹50,000 at any time.",13141,"the balance at any point of time does not exceed ₹50,000",,
 20,dev,simple,How often must a bank do vulnerability assessment and penetration testing on critical systems?,"VA every six months, PT every 12 months.",13643,VA shall be conducted at least once in every six months and PT at least once in 12 months,,
 21,dev,simple,Can a bank outsource its internal audit or loan approval decisions?,"No, core management functions cannot be outsourced.",13139,shall however not outsource core management functions,,
-22,final,simple,In which country must payment companies store their transaction data?,Only in India.,13806,are stored in a system only in India,,
-23,final,simple,Who runs the Bharat Bill payment platform?,NPCI Bharat BillPay Ltd (NBBL).,12616,NBBL is the entity authorised as the Payment System Provider,,
-24,final,simple,For how long is permission to run a new payment system valid?,It is perpetual for a new entity.,13502,will be given on a perpetual basis,,
-25,final,simple,"Whom must a bank inform when it launches a view-only internet banking service, and how soon?","RBI's Department of Regulation, within thirty days of the decision.",13163,The banks commencing view only digital banking channel(s),,
-26,final,simple,By what date did payment firms have to follow the new two-factor authentication rules?,"April 01, 2026.",12898,"shall ensure compliance with these directions by April 01, 2026",,
-27,final,simple,How long may a bank keep an old version of its mobile app working after a new release?,Not more than six months.,13642,not exceeding six months from the date of release of newer version,,
-28,final,simple,How long must banks keep records of customer transactions?,At least five years from the transaction date.,13141,for at least five years from the date of transaction,,
-29,final,simple,How quickly should a wallet company resolve my complaint?,"Preferably 48 hours, and no later than 30 days.",12156,preferably within 48 hours,,
-30,final,simple,What is the cap on merchant fees for debit card payments at small shops?,"0.40% (0.30% for QR), capped at ₹200, for turnover up to ₹20 lakh.",13760,Not exceeding 0.40%,,
+22,dev,simple,In which country must payment companies store their transaction data?,Only in India.,13806,are stored in a system only in India,,
+23,dev,simple,Who runs the Bharat Bill payment platform?,NPCI Bharat BillPay Ltd (NBBL).,12616,NBBL is the entity authorised as the Payment System Provider,,
+24,dev,simple,For how long is permission to run a new payment system valid?,It is perpetual for a new entity.,13502,will be given on a perpetual basis,,
+25,dev,simple,"Whom must a bank inform when it launches a view-only internet banking service, and how soon?","RBI's Department of Regulation, within thirty days of the decision.",13163,The banks commencing view only digital banking channel(s),,
+26,dev,simple,By what date did payment firms have to follow the new two-factor authentication rules?,"April 01, 2026.",12898,"shall ensure compliance with these directions by April 01, 2026",,
+27,dev,simple,How long may a bank keep an old version of its mobile app working after a new release?,Not more than six months.,13642,not exceeding six months from the date of release of newer version,,
+28,dev,simple,How long must banks keep records of customer transactions?,At least five years from the transaction date.,13141,for at least five years from the date of transaction,,
+29,dev,simple,How quickly should a wallet company resolve my complaint?,"Preferably 48 hours, and no later than 30 days.",12156,preferably within 48 hours,,
+30,dev,simple,What is the cap on merchant fees for debit card payments at small shops?,"0.40% (0.30% for QR), capped at ₹200, for turnover up to ₹20 lakh.",13760,Not exceeding 0.40%,,
 31,dev,two,Compare the no-PIN limit for contactless cards with the limit for an offline digital payment.,"Contactless ₹5,000; offline ₹500 per payment (₹2,000 total).",13760,"for transactions up to ₹5,000/- per transaction",13808,The upper limit of an offline payment transaction shall be ₹500
 32,dev,two,Does a new wallet company or a new payment aggregator need more net worth when applying?,"Payment aggregator: ₹15 crore, against ₹5 crore for a wallet (PPI) issuer.",12156,minimum positive net-worth of Rs.5 crore,12896,minimum net-worth of ₹15 crore at the time of tendering application
 33,dev,two,How fast must banks and non-bank payment operators each report a cyber incident to RBI?,Both within six hours of detection.,13643,shall report cyber incidents within six hours of detection,13751,within 6 hours of detection
@@ -36,9 +36,9 @@
 35,dev,two,"What happens when I don't use a credit card for a year, compared with a wallet?",Card: closure process starts. Wallet: made inactive after notice.,13155,has not been used for a period of more than one year,12156,PPIs with no financial transaction for a consecutive period of one year
 36,dev,two,"How many authentication factors does a digital payment need, and up to what amount is an auto-pay exempt?","At least two; recurring auto-pay is exempt up to ₹15,000.",12898,at least two distinct factors of authentication,13374,"authorised without AFA up to ₹15,000/- per transaction"
 37,dev,two,"For how long must banks keep transaction records, and wallet companies their transaction logs?",Banks at least five years; wallet issuers at least ten years.,13141,for at least five years from the date of transaction,12156,log of all the transactions undertaken using the PPIs for at least ten years
-38,final,two,What is the deadline to resolve a complaint for a wallet company and for a bank with an internal ombudsman?,30 days for both.,12156,not later than 30 days from the date of receipt of such complaint,13271,within a period of 30 days from the date of receipt of complaint by the bank
-39,final,two,"What daily compensation applies to a failed UPI transfer, and to a late credit card closure?",₹100 per day (beyond T+1); ₹500 per day.,13807,"If unable to credit the beneficiary account, auto reversal (R)",13155,result in a penalty of ₹500 per calendar day of delay
-40,final,two,Compare the age limit of an internal ombudsman with the review frequency of a bank's fraud policy.,Not over 70 years; policy reviewed at least once in three years.,13271,The IO shall not be over 70 years of age,13641,review the Fraud Risk Management Policy at least once in three years
+38,dev,two,What is the deadline to resolve a complaint for a wallet company and for a bank with an internal ombudsman?,30 days for both.,12156,not later than 30 days from the date of receipt of such complaint,13271,within a period of 30 days from the date of receipt of complaint by the bank
+39,dev,two,"What daily compensation applies to a failed UPI transfer, and to a late credit card closure?",₹100 per day (beyond T+1); ₹500 per day.,13807,"If unable to credit the beneficiary account, auto reversal (R)",13155,result in a penalty of ₹500 per calendar day of delay
+40,dev,two,Compare the age limit of an internal ombudsman with the review frequency of a bank's fraud policy.,Not over 70 years; policy reviewed at least once in three years.,13271,The IO shall not be over 70 years of age,13641,review the Fraud Risk Management Policy at least once in three years
 41,dev,none,What is the current RBI repo rate?,I don't know.,,,,
 42,dev,none,What is the maximum loan-to-value ratio for a gold loan?,I don't know.,,,,
 43,dev,none,How much bank deposit is insured if a bank fails?,I don't know.,,,,
@@ -46,6 +46,56 @@
 45,dev,none,What tax do I pay on crypto profits?,I don't know.,,,,
 46,dev,none,What is the minimum amount for an RTGS transfer?,I don't know.,,,,
 47,dev,none,What interest does a savings account pay?,I don't know.,,,,
-48,final,none,What are the charges for a bank locker?,I don't know.,,,,
-49,final,none,What is the interest rate on an education loan?,I don't know.,,,,
-50,final,none,How many digital rupee notes are in circulation?,I don't know.,,,,
+48,dev,none,What are the charges for a bank locker?,I don't know.,,,,
+49,dev,none,What is the interest rate on an education loan?,I don't know.,,,,
+50,dev,none,How many digital rupee notes are in circulation?,I don't know.,,,,
+51,dev,simple,How much money can I keep on a prepaid metro or bus travel card?,"₹3,000 at any time.",12156,"The amount outstanding, in such PPIs shall not exceed Rs.3,000/- at any point of time",,
+52,dev,simple,How quickly must a bank tell RBI about a robbery at a branch?,"Immediately, and not later than seven days.",13641,immediately (not later than seven days) from their occurrence,,
+53,dev,simple,How often must a bank review the risk category it gives each customer?,At least once every six months.,13141,with such periodicity being at least once in every six months,,
+54,dev,simple,What share of a partnership firm makes a person its beneficial owner for KYC?,More than 10 percent of the capital or profits.,13141,ownership of / entitlement to more than 10 percent of capital or profits of the partnership,,
+55,dev,simple,How soon must a payment fraud be reported to RBI's payments fraud registry?,Within 7 calendar days of the customer reporting it or the entity detecting it.,13808,within 7 calendar days from date of reporting by customer,,
+56,dev,simple,Someone hacked my wallet and I reported it after five days. How much of the loss is mine?,"The transaction value or ₹10,000 per transaction, whichever is lower.",12156,"Transaction value or ₹10,000/- per transaction, whichever is lower",,
+57,dev,simple,"After I report an unauthorised wallet payment, how soon must the company credit the money back?",Within 10 days of being told.,12156,to the customer’s PPI within 10 days from the date of such notification,,
+58,dev,simple,How much of an Indian payment company can new investors from FATF non-compliant countries own?,"In total, less than 20 per cent of the voting power.",13502,should account for less than 20 per cent of the voting power,,
+59,dev,simple,A payment company is being sold. How much public notice must be given first?,"At least 15 calendar days, after RBI approval.",13806,a public notice of at least 15 calendar days shall be given before effecting the changes,,
+60,dev,simple,How long does the appellate authority have to decide an appeal in a dispute between payment system members?,15 working days.,13806,The Appellate Authority shall dispose of the appeal within 15 working days,,
+61,dev,simple,How many months of past statements must my wallet app let me see?,At least the past 6 months.,12156,account statements for at least past 6 months,,
+62,dev,simple,How early must a payment aggregator tell RBI before starting a new category of aggregator business?,At least 30 days before.,12896,shall intimate RBI at least 30 days prior to commencing the new business,,
+63,dev,two,"After getting a no-objection certificate, how long do a wallet applicant and a payment aggregator applicant have to apply to RBI?","30 days for the wallet applicant, 45 days for the aggregator.",12156,within 30 days of obtaining such clearance,12896,within 45 days of obtaining the NOC
+64,dev,two,"How fast must a bank tell the credit bureau that I settled my card dues, and tell the central KYC registry that my details changed?",30 days; seven days.,13155,within 30 days from the date of settlement,13141,the bank shall within seven days or within such period as may be notified
+65,dev,two,"For how many years must a bank's security audits be clean before it offers internet banking, and for how many must a payment operator's auditor have had no other work with it?",Two financial years in both cases.,13163,for the last two financial years,13751,to the audited entity during the last two financial years
+66,dev,two,"Can I be charged for setting up an auto-pay, and how early must I be told before card charges go up?",No charge; at least one month's notice.,13374,No charges shall be levied to the customer for availing the e-mandate facility,13155,giving prior notice of at least one month
+67,dev,none,What is the penalty for a bounced cheque?,I don't know.,,,,
+68,dev,none,What interest rate do banks charge on credit card cash withdrawals?,I don't know.,,,,
+69,dev,none,How much tax is deducted from fixed deposit interest?,I don't know.,,,,
+70,dev,none,Which wallet company in India has the most users?,I don't know.,,,,
+71,final,simple,A bank sent me a credit card I never asked for and billed me for it. What must it pay me?,It must reverse the charges and pay a penalty of twice their value.,13155,twice the value of the charges reversed,,
+72,final,simple,How much cash can I load into my wallet in a month?,"₹50,000, within the wallet's overall limit.",12156,"Cash loading to PPIs shall be limited to Rs.50,000/- per month",,
+73,final,simple,How long must a prepaid wallet stay valid after I last add money?,At least one year.,12156,minimum validity period of one year from the date of last loading / reloading,,
+74,final,simple,My credit card payment is a little late. After how many days can late fees start?,Only when it is past due for more than three days.,13155,only when a credit card account remains 'past due' for more than three days,,
+75,final,simple,I got a new credit card but never activated it. What will the bank do?,"After 30 days it must ask for OTP consent; without it, it closes the account free of charge within seven working days.",13155,if the same has not been activated by the customer for more than 30 days,,
+76,final,simple,"If a bank's internal ombudsman suddenly resigns, how soon must RBI be told?",Within 10 working days.,13271,within 10 working days from the date of such vacancy,,
+77,final,simple,How soon must a newly licensed wallet company start business?,"Within six months, or the licence lapses (one extension of up to six months is possible).",12156,shall commence business within six months from the grant of CoA,,
+78,final,simple,How long must payment system operators keep their audit logs?,At least five years.,13751,Audit logs shall be preserved for a period of at least five years,,
+79,final,simple,How many directors must sit on a bank's IT Strategy Committee?,At least three.,13643,ITSC has minimum of three directors,,
+80,final,simple,After how much inactivity must an Aadhaar payment (AePS) shop operator go through KYC again?,Three months in a row without a transaction.,13808,"for a continuous period of three months, acquiring bank shall carry out KYC of ATO",,
+81,final,simple,What are the limits for paying someone abroad from my wallet?,"₹10,000 per transaction and ₹50,000 per month, only if I ask for the facility.",12156,"per transaction limit not exceeding Rs.10,000/-",,
+82,final,simple,When does a card issuer need my consent before setting a refund against my credit limit?,"When it is above 1% of the credit limit or ₹5,000, whichever is lower, and I have already paid the bill.",13155,"one percent of the credit limit or ₹5000, whichever is lower",,
+83,final,simple,A hacker hits a company that runs IT for my bank. How fast must the bank tell RBI?,Within six hours of the service provider detecting it.,13139,within six hours of detection by the service provider,,
+84,final,simple,Who pays for the customer's loss if a chip card is wrongly processed by its magnetic stripe?,The acquirer.,13760,shall be responsibility of the acquirers,,
+85,final,simple,How soon must a shop's new payment machine be reported with its location details?,Within seven calendar days of activation.,13808,within seven calendar days from operationalisation / activation of the terminal,,
+86,final,simple,How quickly should a bank look into an early warning signal of fraud?,Preferably within 30 days.,13641,"preferably not more than 30 days, for examination of EWS alerts",,
+87,final,simple,From what amount can a demand draft no longer be bought with cash?,"₹50,000 and above.",13141,"for value of ₹50,000 and above shall be effected by debit to the customer’s account",,
+88,final,simple,I dispute an item on my credit card bill. How long does the issuer have to explain it?,At most 30 days from the complaint.,13155,within a maximum period of 30 days from the date of complaint,,
+89,final,two,"How long must I wait for an answer before going to the RBI Ombudsman: for a credit card complaint, and for a dispute about a failed payment?",30 days for the card complaint; one month for the failed payment.,13155,does not respond within a period of 30 days after filing of the complaint,13807,unresolved up to one month
+90,final,two,"How long must unclaimed customer money be held back from profits by a wallet company, and by a payment operator that gave up its licence?",Three years from the wallet's expiry; three years from cancellation of the licence.,12156,for at least three years from the expiry date of PPI,13502,for three years from the date of cancellation of CoA
+91,final,two,I report a wallet hack within three days: what do I lose? And what am I paid per day if an IMPS transfer is not reversed in time?,Nothing (third-party breach); ₹100 per day beyond T+1.,12156,Within three days # | Zero,13807,₹100/- per day if delay is beyond T + 1 day
+92,final,two,"How many days does an internal ombudsman get to review a complaint, and how many may a bank take to answer one about an outsourced service?",At least 10 days; at most 30 days.,13271,IO gets at least 10 days for review,13139,complaints (maximum 30 days)
+93,final,two,"How often should a bank reconcile its account for money arriving from abroad, and its digital payments with its partners?",At most one hour apart; within 24 hours of receiving the settlement files.,13808,The reconciliation interval should normally not exceed one hour,13642,not later than 24 hours from the time of receipt of settlement file(s)
+94,final,two,"How many days do I get to explain myself if my account is put on a debit hold, and if I am accused of fraud?",Seven calendar days; at least 21 days.,13141,within seven calendar days' time,13641,not less than 21 days
+95,final,none,What is the most I can send by UPI in one day?,I don't know.,,,,
+96,final,none,How many free ATM withdrawals do I get each month?,I don't know.,,,,
+97,final,none,What are the NEFT transfer timings on a Sunday?,I don't know.,,,,
+98,final,none,How much does a replacement debit card cost?,I don't know.,,,,
+99,final,none,What is the highest interest a loan app may charge?,I don't know.,,,,
+100,final,none,What minimum balance must I keep in my FASTag?,I don't know.,,,,
